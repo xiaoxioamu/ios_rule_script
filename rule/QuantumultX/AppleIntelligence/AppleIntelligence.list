@@ -1,0 +1,23 @@
+# NAME: AppleIntelligence
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-12-11 00:00:00
+# HOST: 5
+# HOST-SUFFIX: 5
+# HOST-KEYWORD: 2
+# USER-AGENT: 2
+# TOTAL: 14
+HOST,guzzoni.apple.com,AppleIntelligence
+HOST,smoot.apple.com,AppleIntelligence
+HOST,apple-relay.apple.com,AppleIntelligence
+HOST,apple-relay.akamaized.net,AppleIntelligence
+HOST,register.appattest.apple.com,AppleIntelligence
+HOST-SUFFIX,apple-relay.cloudflare.com,AppleIntelligence
+HOST-SUFFIX,apple-relay.fastly-edge.com,AppleIntelligence
+HOST-SUFFIX,apple-relay.mask.apple-dns.net,AppleIntelligence
+HOST-SUFFIX,siri.apple.com,AppleIntelligence
+HOST-SUFFIX,intelligence.apple.com,AppleIntelligence
+HOST-KEYWORD,apple-relay,AppleIntelligence
+HOST-KEYWORD,guzzoni,AppleIntelligence
+USER-AGENT,Siri*,AppleIntelligence
+USER-AGENT,AppleIntelligence*,AppleIntelligence
